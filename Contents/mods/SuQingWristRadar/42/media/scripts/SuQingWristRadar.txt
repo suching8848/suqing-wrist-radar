@@ -1,0 +1,30 @@
+module SuQingWristRadar
+{
+    imports { Base, }
+
+    item RadarModule
+    {
+        DisplayCategory = Electronics,
+        ItemType = base:normal,
+        Weight = 0.1,
+        Icon = SQWR_Module,
+        WorldStaticModel = MotionSensor,
+        Tooltip = Tooltip_SQWR_Module,
+    }
+
+    craftRecipe SQWR_AssembleModule
+    {
+        time = 60,
+        Tags = InHandCraft,
+        category = Assembly,
+        inputs
+        {
+            item 1 [Base.MotionSensor] mode:destroy,
+            item 1 [Base.ElectronicsScrap] mode:destroy,
+        }
+        outputs
+        {
+            item 1 SuQingWristRadar.RadarModule,
+        }
+    }
+}

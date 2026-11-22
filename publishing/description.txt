@@ -1,0 +1,15 @@
+[h1]蘇清的腕表雷达[/h1]
+把自制的雷达模块装到电子腕表上，查看已加载僵尸的位置。白色箭头跟随角色转向，方点与上下三角区分楼层，正在追踪你的僵尸显示为实心黄色。同层追踪者进入 3 格内时边缘静音闪烁。每只僵尸单独绘制，可选 10、25、50 格与楼层过滤。
+
+用 1 个运动传感器和 1 份电子废料组装模块。携带螺丝刀，右键电子腕表安装，再右键开启。右键雷达面板或已改装的手表切换简洁／展开模式及显示项。
+
+适用于 B42.22.2 单人，无必需的工坊前置。从旧电子表病毒雷达迁移时，停用 SuQingPortableVirusDetector_4222，再启用 SuQingWristRadar。可识别旧表的安装标记。原版、CleanUI 的离线回归与原生单模组加载通过，进档显示与帧率待玩家确认。
+
+[h1]SuQing's Wrist Radar[/h1]
+Fit a crafted module to a digital wristwatch to track loaded zombies. The white arrow follows your facing, squares and triangles distinguish floors, and solid yellow marks zombies targeting you. A same-floor pursuer within three tiles triggers a silent edge pulse. Each zombie gets its own marker. Choose a 10-, 25-, or 50-tile range and a floor filter.
+
+Craft the module with one motion sensor and one electronics scrap. Carry a screwdriver, right-click a digital wristwatch to fit the module, then right-click to turn it on. Use the panel or watch context menu to choose compact or expanded view and display options.
+
+For B42.22.2 single-player, with no required Workshop dependencies. If migrating, disable SuQingPortableVirusDetector_4222 and enable SuQingWristRadar. Previously fitted watches are recognized. Offline vanilla and CleanUI regression and native standalone loading passed. In-game visuals and frame rate await player verification.
+
+[url=https://github.com/suching8848/suqing-wrist-radar]源码与说明 / Source and usage[/url]

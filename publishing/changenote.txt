@@ -1,0 +1,2 @@
+首次公开 0.3.1。独立电子腕表雷达，支持逐只标记、三档量程、楼层过滤与静音近身警报。追踪玩家的僵尸使用实心黄色标记。离线验证通过，游戏内显示及帧率待验收。
+First public release, 0.3.1. Standalone wristwatch radar with individual markers, three ranges, floor filtering, and a silent close-threat warning. Solid yellow marks zombies targeting the player. Offline checks passed. In-game visuals and frame rate await verification.
