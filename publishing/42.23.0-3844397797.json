@@ -1,0 +1,16 @@
+{
+  "app_id": 108600,
+  "workshop_id": "3844397797",
+  "version": "0.3.1+b42.23.0",
+  "workshop_manifest": "3917371056791150950",
+  "content_tree_sha256": "03dcda4e341613ab63479c28833d5e69ae6b28ff5f1521e2516362aed2804a33",
+  "mod_versions": {
+    "SuQingWristRadar": "0.3.1"
+  },
+  "content_bytes": 1271567,
+  "content_file_count": 40,
+  "verified_at_bjt": "2026-12-15 00:21:19",
+  "published_at_bjt": "2026-12-15 00:19:43",
+  "anonymous_download_matches": true,
+  "in_game_tested": false
+}

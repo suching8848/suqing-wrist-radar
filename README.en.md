@@ -2,6 +2,16 @@
 
 [简体中文](README.md) · [English](README.en.md)
 
+## B42.23.0 · 2026-12-15
+
+[3844397797 · 0.3.1+b42.23.0](https://steamcommunity.com/sharedfiles/filedetails/?id=3844397797) · [SHA-256](publishing/42.23.0-3844397797.json)
+
+Adds a 42.23.0 branch with the existing Mod IDs and keeps previous builds. Updates watch radar layout and counting.Version selection, Lua and configuration were checked offline. In-game checks are pending.
+
+The [branch manifest](publishing/branches-42.23.0.json) lists Workshop file hashes. Install the complete release from the original Workshop page linked above. Some assets and compiled files are distributed in the Workshop package only.
+
+---
+
 Independent single-player mod for B42.22.2. Version 0.3.1. Mod ID `SuQingWristRadar`. You can craft and use the radar with this mod enabled on its own. Cover B, Rooftop Watch, was selected for this release.
 
 ## Setup

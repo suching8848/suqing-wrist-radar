@@ -2,6 +2,16 @@
 
 [简体中文](README.md) · [English](README.en.md)
 
+## B42.23.0 · 2026-12-15
+
+[3844397797 · 0.3.1+b42.23.0](https://steamcommunity.com/sharedfiles/filedetails/?id=3844397797) · [SHA-256](publishing/42.23.0-3844397797.json)
+
+新增 42.23.0 分支，保留旧版分支与 Mod ID。更新手表雷达布局及目标计数逻辑。已离线检查版本选择、Lua 编译和配置，实机待验收。
+
+[分支文件清单](publishing/branches-42.23.0.json)列出工坊文件及校验值。完整安装包请使用上面的原工坊条目。部分资源和编译产物仅随工坊包分发。
+
+---
+
 B42.22.2 单人模组，版本 0.3.1，Mod ID 为 `SuQingWristRadar`。可在只启用本模组的游戏中制作和使用。封面采用 B「天台观察尸群」。
 
 ## 制作与开启

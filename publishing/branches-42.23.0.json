@@ -1,0 +1,87 @@
+{
+  "SuQingWristRadar": {
+    "folder": "Contents/mods/SuQingWristRadar/42.23",
+    "files": {
+      "icon.png": {
+        "sha256": "bbe3adfb0360b72140614632c77f3464956c2a5de706faf506780d20462f7450",
+        "bytes": 1098
+      },
+      "mod.info": {
+        "sha256": "e902ddb9accbb230227235980b48552642b98a8c786e25919a693228ef1cd977",
+        "bytes": 477
+      },
+      "poster.png": {
+        "sha256": "0c1abeaa3d1133626dd8143ab9843ffd1ebc167e682dc37ef5b750439463df0d",
+        "bytes": 578042
+      },
+      "media/scripts/SuQingWristRadar.txt": {
+        "sha256": "5993db66c4e67838d3f3ad1081b533004f6c807e94b767536335c5930fdce4dd",
+        "bytes": 640
+      },
+      "media/textures/Item_SQWR_Module.png": {
+        "sha256": "1eed17ff84f1ae581ebf2e2c58ece1f84e52a5ddf30d13b00e0c6233b088be08",
+        "bytes": 366
+      },
+      "media/ui/SuQingWristRadar/AlertRing.png": {
+        "sha256": "69b8757bca5b8117426a0d1b563ca9ef9b226482b34330883912fadc2aeaa8d7",
+        "bytes": 5366
+      },
+      "media/ui/SuQingWristRadar/RangeGrid.png": {
+        "sha256": "63dd3bc1785cfe657e7bab43527442a4a3379cf197a29eeccb729722c288475e",
+        "bytes": 15997
+      },
+      "media/lua/client/SuQingWristRadarMenu.lua": {
+        "sha256": "97412c7c9e3effa09bfa932de7191211897903ef5bf34f5cbfeab204eed674ca",
+        "bytes": 3906
+      },
+      "media/lua/shared/SuQingWristRadar/Core.lua": {
+        "sha256": "f5407378ec91673a01aa15780344bec2d5b242320b392cf41008cf246f13cc7f",
+        "bytes": 2588
+      },
+      "media/lua/shared/Translate/CN/ItemName.json": {
+        "sha256": "d0112f6e76c834ddc9a0a4099091664a0ef0bd5ce9bba015a21b3dd5e051c065",
+        "bytes": 59
+      },
+      "media/lua/shared/Translate/CN/Recipes.json": {
+        "sha256": "ec100bd6b624ec2f40253689a559a99e85a4f4c4aad0590e2107f5c73e824728",
+        "bytes": 56
+      },
+      "media/lua/shared/Translate/CN/Tooltip.json": {
+        "sha256": "4135cdf6e2a4a36437c1e40e20fb82b3f29c5d0ee37c404f9e21f30a01f3de09",
+        "bytes": 65
+      },
+      "media/lua/shared/Translate/CN/UI.json": {
+        "sha256": "19b1bba08ff352b438944f160aab655c69232cf186133cd9ead96617fe22c87d",
+        "bytes": 2480
+      },
+      "media/lua/shared/Translate/EN/ItemName.json": {
+        "sha256": "d0f8e0ae6cfebd2bdf98dd15c74068477becabb311196dea014c53f7fd3a9252",
+        "bytes": 59
+      },
+      "media/lua/shared/Translate/EN/Recipes.json": {
+        "sha256": "9ecd19edd9cceebbf033b783a2e724ff1569809da59559d82cfa89fbe150ad89",
+        "bytes": 59
+      },
+      "media/lua/shared/Translate/EN/Tooltip.json": {
+        "sha256": "8b0665e69d4aa004e45144544d4a18122be6a899bf8d9bd4fb30965ad8a359ee",
+        "bytes": 79
+      },
+      "media/lua/shared/Translate/EN/UI.json": {
+        "sha256": "d22ad57c0ba133bb04a804dca34a143fa2991e95f14b0c21f5d6caf8737696e0",
+        "bytes": 2483
+      },
+      "media/lua/client/SuQingWristRadar/Memory.lua": {
+        "sha256": "c80c5fab2d5ac98d84eb1542cac738a3b0798ed590ef34a56bdc456c74701c55",
+        "bytes": 2785
+      },
+      "media/lua/client/SuQingWristRadar/Radar.lua": {
+        "sha256": "c72da77d01dc7f551271c00c7d73c9da3fd2f642098b45b55920fe179a662875",
+        "bytes": 16923
+      },
+      "media/lua/client/SuQingWristRadar/Scan.lua": {
+        "sha256": "e16341864ebb9f0476a609a22e4ecaa85c3c73b10d47bbe5ea47adf2f0f978ba",
+        "bytes": 2983
+      }
+    }
+  }
+}
